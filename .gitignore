@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# FreeCAD
+*.FCStd1
+*.FCBak
+*.FCStd?
+*.autosave
+*.bak
+
+# CAD exports - temporary
+*.stl
+*.step
+*.stp
+*.iges
+*.igs
+
+# Simulation outputs
+*.msh
+*.vtk
+*.vtu
+*.dat
+*.odb
+*.sim
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*~
+
