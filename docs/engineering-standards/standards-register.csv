@@ -1,0 +1,14 @@
+Standard ID,Title,Revision,Issuing Organisation,Engineering Application,Applicability
+NASA-STD-5001,Structural Design and Test Factors of Safety for Spaceflight Hardware,B with Change 3,NASA,Structural design and verification,Aerospace
+NASA-STD-5002,Load Analyses of Spacecraft and Payloads,B,NASA,Structural load analysis,Aerospace
+NASA-STD-5017,Design and Development Requirements for Mechanisms,B,NASA,Mechanical mechanisms,Aerospace
+NASA-STD-5019,Fracture Control Requirements for Spaceflight Hardware,A with Change 4,NASA,Fracture control,Aerospace
+NASA-STD-5020,Requirements for Threaded Fastening Systems in Spaceflight Hardware,B revalidated 2026,NASA,Fasteners and joints,Aerospace
+NASA-STD-6016,Standard Materials and Processes Requirements for Spacecraft,C with Change 2,NASA,Materials and manufacturing,Aerospace
+GSFC-STD-7000,General Environmental Verification Standard,B,NASA GSFC,Environmental testing,Aerospace
+ASME Y14.5,Dimensioning and Tolerancing,2018 reaffirmed 2024,ASME,Geometric dimensioning and tolerancing,General and Aerospace
+ASME Y14.100,Engineering Drawing Practices,2017,ASME,Engineering drawings,General and Aerospace
+ASME Y14.41,Digital Product Definition Data Practices,2026,ASME,Digital CAD product definition,General and Aerospace
+ISO 1101,Geometrical Product Specifications,2017,ISO,Geometric tolerancing,General
+ISO 286-1,ISO Code System for Tolerances on Linear Sizes,2010 confirmed 2026,ISO,Fits and dimensional tolerances,General
+ISO 12100,Safety of Machinery,2010 confirmed 2022,ISO,Machinery risk assessment,Mechanical
