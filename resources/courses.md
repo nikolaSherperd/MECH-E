@@ -1,0 +1,1 @@
+https://learn.mit.edu/search?resource=4206&resource_title=elements-of-mechanical-design
