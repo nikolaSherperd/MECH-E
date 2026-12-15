@@ -33,7 +33,6 @@ venv/
 Thumbs.db
 
 # Editors
-.vscode/
 .idea/
 
 # Temporary files
@@ -41,3 +40,5 @@ Thumbs.db
 *.log
 *~
 
+config.bat
+node_modules

@@ -93,4 +93,4 @@ Engineering models, calculations and simulations are educational and development
 
 ## License
 
-See the LICENSE file for applicable licensing information.
+See the LICENSE file for applicable licensing info.
