@@ -6,7 +6,7 @@
 
 This repository documents the systematic study, application and practical implementation of mechanical engineering principles.
 
-It serves as my technical workspace for developing engineering competencies through theoretical study, mathematical modelling, computational analysis, mechanical design, CAD development, simulation, manufacturing and experimental validation.
+It serves as my technical workspace for developing engineering competencies through theoretical study, mathematical modelling, computational analysis, mechanical design, CAD development, simulation, manufacturing and experimental validation..
 
 The repository combines structured coursework with my independently developed engineering projects.
 
