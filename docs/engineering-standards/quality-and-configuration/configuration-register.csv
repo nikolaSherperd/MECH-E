@@ -1,0 +1,6 @@
+Item ID,Project,Item Name,Item Type,Current Revision,Status,Owner,Approval Date,Related Documents,Change Reference,Remarks
+001-MECH-PRT-0001,001-shaft-assembly,Shaft,PRT,A,DRAFT,,,,
+001-MECH-ASM-0001,001-shaft-assembly,Shaft Assembly,ASM,A,DRAFT,,,,
+002-MECH-PRT-0001,002-gearbox,Gear,PRT,A,DRAFT,,,,
+002-MECH-ASM-0001,002-gearbox,Gearbox Assembly,ASM,A,DRAFT,,,,
+004-MECH-ASM-0001,004-cubesat-structure,CubeSat Primary Structure,ASM,A,DRAFT,,,,
