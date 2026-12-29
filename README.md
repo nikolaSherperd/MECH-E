@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repository documents the systematic study, application and practical implementation of mechanical engineering principles.
+This repository documents my study, application and practical implementation of mechanical engineering principles.
 
 It serves as my technical workspace for developing engineering competencies through theoretical study, mathematical modelling, computational analysis, mechanical design, CAD development, simulation, manufacturing and experimental validation..
 
@@ -12,16 +12,16 @@ The repository combines structured coursework with my independently developed en
 
 ## Engineering Disciplines
 
-- Mechanical Design Engineering
-- Mechanics of Materials
-- Machine Design
-- Mechanical Systems and Mechanisms
-- Engineering Materials
-- Manufacturing Engineering
-- Computer-Aided Design (CAD)
+- Mechanical Design Engineering.
+- Mechanics of Materials.
+- Machine Design.
+- Mechanical Systems and Mechanisms.
+- Engineering Materials.
+- Manufacturing Engineering.
+- Computer-Aided Design (CAD).
 - Structural Analysis and Finite Element Analysis (FEA)
-- Precision Engineering
-- Product Development and Prototyping
+- Precision Engineering.
+- Product Development and Prototyping.
 
 ## Engineering Tools
 
